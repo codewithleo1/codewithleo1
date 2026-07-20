@@ -10,45 +10,61 @@ I build autonomous AI systems — multi-agent pipelines, RAG-powered backends, a
 
 ### 🔴 [EADA — Enterprise Autonomous Data Analyst](https://github.com/codewithleo1/eada)
 Multi-agent AI platform for autonomous data analysis — built across 9 phases on CPU-only hardware using free tools.
-`LangGraph` `Gemini 2.5 Flash` `Groq LLaMA 3.3 70B` `FastAPI` `PostgreSQL` `Redis` `Qdrant` `React` `Docker` `GitHub Actions`
+
+`LangGraph` `Gemini 2.5 Flash` `Groq LLaMA 3.3 70B` `FastAPI` `PostgreSQL` `Redis` `Qdrant` `React` `TypeScript` `Docker Compose` `Nginx` `GitHub Actions`
 
 ---
 
-### 🟢 [Green Job Agent](https://github.com/codewithleo1/Green-Job-Agent) · [![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=flat&logo=streamlit)](https://green-jobs-career-advisor.streamlit.app/)
-Autonomous AI career advisor for green job transitions — with login system, full run history, PDF report export, and 25 automated tests.
-`Gemini 2.5 Flash` `DuckDuckGo Search` `Streamlit` `SQLite` `fpdf2` `Python`
+### 🟣 [AEGIS — Autonomous Enterprise Helpdesk](https://github.com/codewithleo1/AEGIS-Autonomous-Enterprise-Grid-Intelligence-System) · [![Employee Dashboard](https://img.shields.io/badge/Live-Employee_Dashboard-4F46E5?style=flat&logo=vercel)](https://aegis-autonomous-enterprise-grid-in-seven.vercel.app/) [![IT Agent Dashboard](https://img.shields.io/badge/Live-IT_Agent_Dashboard-4F46E5?style=flat&logo=vercel)](https://aegis-autonomous-enterprise-grid-in-alpha.vercel.app/)
+Enterprise helpdesk AI — JWT auth, RBAC, 6 business tools via native Groq tool-calling, per-session Redis memory, ticket scoping by role. Deployed on Render + Vercel + Supabase + Upstash.
 
----
-
-### 📄 [RAG Document Retrieval](https://github.com/codewithleo1/RAG-Application-with-Dynamic-Document-Uploads)
-Dynamic document upload pipeline with semantic search — upload any doc, ask questions, get cited answers.
-`LangChain` `ChromaDB` `FastAPI` `Python`
+`Groq LLaMA 3.3 70B` `FastAPI` `Async SQLAlchemy` `Supabase PostgreSQL` `Upstash Redis` `Pydantic v2` `React 18` `Vite` `Tailwind CSS` `Docker` `GitHub Actions` `Render` `Vercel` `JWT Auth` `SlowAPI`
 
 ---
 
 ### ⚡ [ACSA — Autonomous Customer Support Agent](https://github.com/codewithleo1/Autonomous-Customer-Support-Agent)
-Agentic customer support system with intelligent escalation logic, real-time WebSocket streaming, and RAG-powered responses.
-`LangGraph` `ChromaDB` `Redis` `FastAPI` `WebSocket` `Groq LLaMA 3.3 70B`
+Multi-agent customer support system — intent classifier → ReAct agent → critic → escalation. Real-time WebSocket streaming. 25/25 tests passing. CI green.
+
+`LangGraph` `Groq LLaMA 3.3 70B` `ChromaDB` `Redis` `FastAPI` `WebSocket` `Streamlit` `all-MiniLM-L6-v2` `SlowAPI` `GitHub Actions` `uv`
+
+---
+
+### 🟢 [Green Job Agent](https://github.com/codewithleo1/Green-Job-Agent) · [![Live Demo](https://img.shields.io/badge/Live-Streamlit-FF4B4B?style=flat&logo=streamlit)](https://green-jobs-career-advisor.streamlit.app/)
+Autonomous AI career advisor for green job transitions — login system, RBAC, full run history, PDF export, 25 automated tests.
+
+`Groq LLaMA 3.3 70B` `DuckDuckGo Search` `Streamlit` `SQLite` `sqlite-utils` `bcrypt` `fpdf2` `pytest` `python-dotenv` `uv`
+
+---
+
+### 📄 [DocuRAG — Intelligent Document Retrieval](https://github.com/codewithleo1/RAG-Application-with-Dynamic-Document-Uploads) · [![Live Demo](https://img.shields.io/badge/Live-Streamlit-FF4B4B?style=flat&logo=streamlit)](https://docurag-intelligence.streamlit.app/)
+Dynamic document upload pipeline with semantic search — upload any doc, ask questions, get cited answers with source references.
+
+`LangChain` `ChromaDB` `FastAPI` `HuggingFace Embeddings` `Streamlit` `Python`
 
 ---
 
 ## 🔨 Currently Building
 
-### [AEGIS — Autonomous Enterprise Helpdesk](https://github.com/codewithleo1/AEGIS-Autonomous-Enterprise-Grid-Intelligence-System)
-Enterprise helpdesk AI with query routing, tool-calling, and structured output.
-`Groq` `FastAPI` `PostgreSQL`
+### [AI Sales CRM Assistant](https://github.com/codewithleo1)
+AI-powered CRM that analyzes deals, predicts churn, and drafts follow-up emails — React frontend + FastAPI backend + Groq AI.
+
+`React 18` `Vite` `Tailwind CSS` `shadcn/ui` `Zustand` `FastAPI` `Groq LLaMA` `Supabase PostgreSQL` `Async SQLAlchemy` `Render` `Vercel`
 
 ---
 
 ## 🛠️ Stack
 
 ```
-LLMs & APIs     Groq (LLaMA 3.3 70B) · Gemini 2.5 Flash · OpenAI
-Agentic AI      LangGraph · CrewAI · Tool Calling · MCP
-RAG             ChromaDB · FAISS · LangChain · LlamaIndex
-Backend         FastAPI · WebSocket · Redis · PostgreSQL · SQLite
-DevOps          Docker Compose · GitHub Actions · Nginx
-ML / DS         Scikit-learn · PyTorch · TensorFlow · Pandas · NumPy
+LLMs & APIs       Groq (LLaMA 3.3 70B) · Gemini 2.5 Flash · OpenAI
+Agentic AI        LangGraph · Tool Calling · ReAct · MCP · CrewAI
+RAG               ChromaDB · Qdrant · FAISS · LangChain · LlamaIndex · HuggingFace Embeddings
+Backend           FastAPI · WebSocket · Async SQLAlchemy · Pydantic v2 · SlowAPI
+Databases         PostgreSQL · Redis · SQLite · Supabase · Upstash
+Auth & Security   JWT · bcrypt · API Key Auth · RBAC
+Frontend          React 18 · Vite · TypeScript · Tailwind CSS · shadcn/ui · Streamlit
+DevOps            Docker · Docker Compose · Nginx · GitHub Actions · Render · Vercel
+ML / DS           Scikit-learn · PyTorch · TensorFlow · Pandas · NumPy · Evidently
+Package Mgmt      uv · pip · npm
 ```
 
 ---
@@ -57,8 +73,7 @@ ML / DS         Scikit-learn · PyTorch · TensorFlow · Pandas · NumPy
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Suraj_Chopade-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/suraj-4b9323268)
 [![GitHub](https://img.shields.io/badge/GitHub-codewithleo1-181717?style=flat&logo=github)](https://github.com/codewithleo1)
-[![Streamlit](https://img.shields.io/badge/Live_App-green--jobs--career--advisor-FF4B4B?style=flat&logo=streamlit)](https://green-jobs-career-advisor.streamlit.app/)
-
+[![Email](https://img.shields.io/badge/Email-surajchopade50@gmail.com-EA4335?style=flat&logo=gmail)](mailto:surajchopade50@gmail.com)
 ---
 
 > *"Ship real systems. Learn in public. Build what matters."*
